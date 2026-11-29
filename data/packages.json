@@ -1,12 +1,12 @@
 [
   {
-    "id": "3f744f19-12d2-40e0-84d4-8bc5a52dbc8e",
-    "nickname": "Soo - Shipbob",
-    "tracking_number": "SBAAAAQMCD9RHP297",
-    "carrier": "usps",
+    "id": "2ff47cb7-323f-4150-9702-59d3fe140924",
+    "nickname": "NT - 789563",
+    "tracking_number": "YWE00001839693265",
+    "carrier": "yanwen",
     "status": "unknown",
     "notes": "",
-    "added_at": "2026-11-28T19:15:04.544Z",
+    "added_at": "2026-11-29T07:35:25.002Z",
     "updated_at": null
   },
   {
@@ -34,10 +34,10 @@
     "nickname": "HC - 465143",
     "tracking_number": "1Z04GK220323962552",
     "carrier": "ups",
-    "status": "out_for_delivery",
+    "status": "in_transit",
     "notes": "T",
     "added_at": "2026-11-24T20:25:50.233Z",
-    "updated_at": "2026-11-28T19:12:58.945Z"
+    "updated_at": "2026-11-25T20:07:23.937Z"
   },
   {
     "id": "fc93c653-c3d9-4208-9a13-14dafd300f36",
