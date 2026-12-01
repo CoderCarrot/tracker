@@ -34,10 +34,10 @@
     "nickname": "MAC - 8175",
     "tracking_number": "92001902673388001158017955",
     "carrier": "usps",
-    "status": "label_created",
+    "status": "in_transit",
     "notes": "",
     "added_at": "2026-11-28T02:00:22.355Z",
-    "updated_at": "2026-11-29T07:37:39.197Z"
+    "updated_at": "2026-12-01T17:21:30.510Z"
   },
   {
     "id": "041c287d-489c-4149-b0ae-c2472e7fa44b",
