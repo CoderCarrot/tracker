@@ -4,10 +4,10 @@
     "nickname": "Plum",
     "tracking_number": "9334620621700008561674",
     "carrier": "usps",
-    "status": "unknown",
+    "status": "in_transit",
     "notes": "",
     "added_at": "2026-12-03T17:58:00.863Z",
-    "updated_at": null
+    "updated_at": "2026-12-04T16:14:51.180Z"
   },
   {
     "id": "b7aa7249-5515-4c61-91b1-ac5cb2919b33",
