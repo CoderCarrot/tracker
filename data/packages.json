@@ -4,10 +4,10 @@
     "nickname": "KA",
     "tracking_number": "92055902673388000488388721",
     "carrier": "usps",
-    "status": "unknown",
+    "status": "label_created",
     "notes": "",
     "added_at": "2026-12-05T01:30:22.578Z",
-    "updated_at": null
+    "updated_at": "2026-12-05T01:30:32.384Z"
   },
   {
     "id": "0fbbc021-382f-4b9d-9b3f-da3302a25ba0",
