@@ -54,10 +54,10 @@
     "nickname": "SD - 710792",
     "tracking_number": "9434650206241020957959",
     "carrier": "usps",
-    "status": "in_transit",
+    "status": "out_for_delivery",
     "notes": "M",
     "added_at": "2026-11-30T19:10:50.868Z",
-    "updated_at": "2026-12-06T19:50:46.465Z"
+    "updated_at": "2026-12-07T17:12:32.423Z"
   },
   {
     "id": "2ff47cb7-323f-4150-9702-59d3fe140924",
