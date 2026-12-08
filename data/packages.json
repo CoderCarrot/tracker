@@ -34,10 +34,10 @@
     "nickname": "FB - SP",
     "tracking_number": "9300111043900510449642",
     "carrier": "usps",
-    "status": "out_for_delivery",
+    "status": "delivered",
     "notes": "T",
     "added_at": "2026-12-04T20:33:17.052Z",
-    "updated_at": "2026-12-07T17:12:21.054Z"
+    "updated_at": "2026-12-08T21:05:02.418Z"
   },
   {
     "id": "5457f981-591f-4613-9326-79187af57d4b",
