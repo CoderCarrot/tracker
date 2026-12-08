@@ -4,10 +4,10 @@
     "nickname": "EMAS - 86876",
     "tracking_number": "9200190323035503965713",
     "carrier": "usps",
-    "status": "unknown",
+    "status": "label_created",
     "notes": "",
     "added_at": "2026-12-07T17:14:56.618Z",
-    "updated_at": null
+    "updated_at": "2026-12-08T21:48:21.402Z"
   },
   {
     "id": "e9cd5133-62c6-4781-a087-30ba56b20e9e",
