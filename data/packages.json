@@ -1,23 +1,23 @@
 [
   {
-    "id": "c0f3a765-e600-4d71-838b-6504977166a4",
-    "nickname": "EMAS - 86876",
-    "tracking_number": "9200190323035503965713",
+    "id": "63249ab6-b51a-4d7f-8f2c-bd6b450c4f91",
+    "nickname": "SG - 712340",
+    "tracking_number": "9400150206242058673208",
     "carrier": "usps",
-    "status": "label_created",
+    "status": "unknown",
     "notes": "",
-    "added_at": "2026-12-07T17:14:56.618Z",
-    "updated_at": "2026-12-08T21:48:21.402Z"
+    "added_at": "2026-12-10T04:15:44.210Z",
+    "updated_at": null
   },
   {
     "id": "e9cd5133-62c6-4781-a087-30ba56b20e9e",
     "nickname": "HC - 474664",
     "tracking_number": "9235990409333503985023",
     "carrier": "usps",
-    "status": "out_for_delivery",
-    "notes": "W",
+    "status": "in_transit",
+    "notes": "F",
     "added_at": "2026-12-06T19:52:02.844Z",
-    "updated_at": "2026-12-09T21:21:23.215Z"
+    "updated_at": "2026-12-07T00:02:27.934Z"
   },
   {
     "id": "a6209ab8-8705-47eb-a967-294d555494f6",
@@ -34,10 +34,10 @@
     "nickname": "FB - SP",
     "tracking_number": "9300111043900510449642",
     "carrier": "usps",
-    "status": "delivered",
+    "status": "in_transit",
     "notes": "T",
     "added_at": "2026-12-04T20:33:17.052Z",
-    "updated_at": "2026-12-08T21:05:02.418Z"
+    "updated_at": "2026-12-04T20:33:33.070Z"
   },
   {
     "id": "5457f981-591f-4613-9326-79187af57d4b",
@@ -64,10 +64,10 @@
     "nickname": "SD - 710792",
     "tracking_number": "9434650206241020957959",
     "carrier": "usps",
-    "status": "delivered",
+    "status": "in_transit",
     "notes": "M",
     "added_at": "2026-11-30T19:10:50.868Z",
-    "updated_at": "2026-12-08T21:05:04.483Z"
+    "updated_at": "2026-12-06T19:50:46.465Z"
   },
   {
     "id": "2ff47cb7-323f-4150-9702-59d3fe140924",
