@@ -4,10 +4,10 @@
     "nickname": "HP13627",
     "tracking_number": "420946089214490362894367875827",
     "carrier": "usps",
-    "status": "unknown",
+    "status": "label_created",
     "notes": "",
     "added_at": "2026-12-10T18:30:00.656Z",
-    "updated_at": null
+    "updated_at": "2026-12-10T18:30:06.809Z"
   },
   {
     "id": "63249ab6-b51a-4d7f-8f2c-bd6b450c4f91",
