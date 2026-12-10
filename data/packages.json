@@ -4,10 +4,10 @@
     "nickname": "SG - 712340",
     "tracking_number": "9400150206242058673208",
     "carrier": "usps",
-    "status": "unknown",
+    "status": "label_created",
     "notes": "",
     "added_at": "2026-12-10T04:15:44.210Z",
-    "updated_at": null
+    "updated_at": "2026-12-10T04:15:51.325Z"
   },
   {
     "id": "e9cd5133-62c6-4781-a087-30ba56b20e9e",
