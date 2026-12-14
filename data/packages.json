@@ -4,10 +4,10 @@
     "nickname": "St",
     "tracking_number": "92346902673388000597852594",
     "carrier": "usps",
-    "status": "unknown",
+    "status": "label_created",
     "notes": "",
     "added_at": "2026-12-14T21:10:34.013Z",
-    "updated_at": null
+    "updated_at": "2026-12-14T21:10:43.612Z"
   },
   {
     "id": "100889c6-aa4c-4357-a8d6-10cc8750135e",
