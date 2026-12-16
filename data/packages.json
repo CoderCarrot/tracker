@@ -54,10 +54,10 @@
     "nickname": "HC - 484988",
     "tracking_number": "9214490409333512022261",
     "carrier": "usps",
-    "status": "out_for_delivery",
+    "status": "delivered",
     "notes": "W",
     "added_at": "2026-12-11T02:36:23.310Z",
-    "updated_at": "2026-12-15T20:47:05.574Z"
+    "updated_at": "2026-12-16T22:54:08.840Z"
   },
   {
     "id": "3c088eda-ccd8-4e01-b59a-1991fe73199f",
