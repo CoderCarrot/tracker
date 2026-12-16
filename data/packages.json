@@ -24,10 +24,10 @@
     "nickname": "CCC",
     "tracking_number": "9334610579700008389031",
     "carrier": "usps",
-    "status": "label_created",
+    "status": "in_transit",
     "notes": "",
     "added_at": "2026-12-15T01:15:04.664Z",
-    "updated_at": "2026-12-15T01:15:14.665Z"
+    "updated_at": "2026-12-16T22:53:41.278Z"
   },
   {
     "id": "b356e813-3453-471a-a26a-5e1c87dcbb68",
