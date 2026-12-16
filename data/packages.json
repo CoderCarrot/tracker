@@ -4,10 +4,10 @@
     "nickname": "HC - 487361",
     "tracking_number": "9235990409333504242743",
     "carrier": "usps",
-    "status": "unknown",
+    "status": "label_created",
     "notes": "",
     "added_at": "2026-12-16T18:54:44.993Z",
-    "updated_at": null
+    "updated_at": "2026-12-16T18:54:56.066Z"
   },
   {
     "id": "576fb676-0768-4c79-b008-3c795882c793",
