@@ -4,10 +4,10 @@
     "nickname": "Pix",
     "tracking_number": "92001902673388001223424152",
     "carrier": "usps",
-    "status": "label_created",
+    "status": "in_transit",
     "notes": "",
     "added_at": "2026-12-17T20:57:28.048Z",
-    "updated_at": "2026-12-17T20:57:35.409Z"
+    "updated_at": "2026-12-18T19:43:20.841Z"
   },
   {
     "id": "de916bcc-59d2-48c9-abec-ff5e9cffc764",
