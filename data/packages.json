@@ -334,10 +334,10 @@
     "nickname": "OS - 7267",
     "tracking_number": "4209460834689235990362894340502779",
     "carrier": "usps",
-    "status": "in_transit",
+    "status": "out_for_delivery",
     "notes": "M",
     "added_at": "2026-11-13T01:31:17.967Z",
-    "updated_at": "2026-12-16T22:54:48.216Z"
+    "updated_at": "2026-12-18T16:08:19.883Z"
   },
   {
     "id": "a2c3c77b-9af3-40cd-922e-2bcb6d307646",
