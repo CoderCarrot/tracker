@@ -64,10 +64,10 @@
     "nickname": "St",
     "tracking_number": "92346902673388000597852594",
     "carrier": "usps",
-    "status": "in_transit",
+    "status": "out_for_delivery",
     "notes": "F",
     "added_at": "2026-12-14T21:10:34.013Z",
-    "updated_at": "2026-12-15T20:47:22.373Z"
+    "updated_at": "2026-12-18T16:08:35.565Z"
   },
   {
     "id": "100889c6-aa4c-4357-a8d6-10cc8750135e",
