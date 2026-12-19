@@ -4,10 +4,10 @@
     "nickname": "Pix",
     "tracking_number": "92001902673388001223424152",
     "carrier": "usps",
-    "status": "in_transit",
+    "status": "delivered",
     "notes": "M",
     "added_at": "2026-12-17T20:57:28.048Z",
-    "updated_at": "2026-12-18T19:43:22.368Z"
+    "updated_at": "2026-12-19T20:10:39.491Z"
   },
   {
     "id": "de916bcc-59d2-48c9-abec-ff5e9cffc764",
@@ -44,10 +44,10 @@
     "nickname": "CCC",
     "tracking_number": "9334610579700008389031",
     "carrier": "usps",
-    "status": "delivered",
+    "status": "in_transit",
     "notes": "M",
     "added_at": "2026-12-15T01:15:04.664Z",
-    "updated_at": "2026-12-18T19:54:48.007Z"
+    "updated_at": "2026-12-16T22:53:44.098Z"
   },
   {
     "id": "b356e813-3453-471a-a26a-5e1c87dcbb68",
@@ -84,10 +84,10 @@
     "nickname": "HP13627",
     "tracking_number": "420946089214490362894367875827",
     "carrier": "usps",
-    "status": "in_transit",
-    "notes": "R",
+    "status": "label_created",
+    "notes": "",
     "added_at": "2026-12-10T18:30:00.656Z",
-    "updated_at": "2026-12-18T19:54:59.750Z"
+    "updated_at": "2026-12-10T18:30:06.809Z"
   },
   {
     "id": "63249ab6-b51a-4d7f-8f2c-bd6b450c4f91",
