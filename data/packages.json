@@ -4,10 +4,10 @@
     "nickname": "Pram",
     "tracking_number": "9300120116200649719454",
     "carrier": "usps",
-    "status": "unknown",
+    "status": "in_transit",
     "notes": "",
     "added_at": "2026-12-23T20:25:17.879Z",
-    "updated_at": null
+    "updated_at": "2026-12-23T20:25:56.794Z"
   },
   {
     "id": "293350d4-4294-4091-bb75-0e2273866318",
