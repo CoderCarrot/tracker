@@ -4,10 +4,10 @@
     "nickname": "D",
     "tracking_number": "9300111053100129096306",
     "carrier": "usps",
-    "status": "unknown",
+    "status": "in_transit",
     "notes": "",
     "added_at": "2027-01-01T02:35:00.907Z",
-    "updated_at": null
+    "updated_at": "2027-01-01T02:35:03.134Z"
   },
   {
     "id": "d5e2b211-c7b9-4310-a9c5-5860a9dcd45f",
